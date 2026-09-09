@@ -1,24 +1,13 @@
-CLASS z01_lcl_coche_20 DEFINITION
-  PUBLIC
-  FINAL
-  CREATE PUBLIC .
+class Z01_LCL_COCHE_20 definition
+  public
+  create private .
 
-  PUBLIC SECTION.
-    DATA color TYPE string.
-    METHODS arrancar
-      RETURNING VALUE(rv_mensaje) TYPE string.
-
-  PROTECTED SECTION.
-  PRIVATE SECTION.
+public section.
+protected section.
+private section.
 ENDCLASS.
 
 
 
-CLASS z01_lcl_coche_20 IMPLEMENTATION.
-  METHOD arrancar.
-    "rv = return value"
-*incluir comentario
-    rv_mensaje = 'El coche arranca'.
-  ENDMETHOD.
-
+CLASS Z01_LCL_COCHE_20 IMPLEMENTATION.
 ENDCLASS.

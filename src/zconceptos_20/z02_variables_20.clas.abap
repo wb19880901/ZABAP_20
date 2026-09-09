@@ -59,11 +59,11 @@ CLASS z02_variables_20 IMPLEMENTATION.
 
     "Ejercicio 6 — Variable de tipo fecha"
     DATA lv_fecha TYPE d.
-    lv_fecha = '12345679'.
+    lv_fecha = '20240501'.
     out->write( lv_fecha ).
 
 
-    "Ejercicio 7 — Reto final (combinarlo todo)"
+    "Ejercicio 7 — Reto final ((combinarlo todo: fecha, texto e importe)"
     DATA lv_producto TYPE string.
     DATA lv_precio TYPE p LENGTH 8 DECIMALS 2.
     DATA lv_fechaalta TYPE d.
@@ -72,10 +72,24 @@ CLASS z02_variables_20 IMPLEMENTATION.
     lv_precio = '50.50'.
     lv_fechaalta = '20250101'.
 
-    out->write( |Producto: { lv_producto } Precio: { lv_precio } Fecha: { lv_fechaalta }| ).
     out->write( lv_fechaalta ).
 
-    endmethod.
+    out->write(
+      |Producto: { lv_producto }, precio: { lv_precio }, alta: { lv_fechaalta DATE = USER }|
+    ).
+
+    "Formatos Fecha
+*    DATE = USER          → formato del usuario
+*    DATE = ISO           → 2025-03-15
+*    DATE = RAW           → 20250315
+*    DATE = ENVIRONMENT   → formato determinado por el entorno
+
+    out->write( |USER        -> { lv_fechaalta DATE = USER }| ).
+    out->write( |ISO         -> { lv_fechaalta DATE = ISO }| ).
+    out->write( |RAW         -> { lv_fechaalta DATE = RAW }| ).
+    out->write( |ENVIRONMENT -> { lv_fechaalta DATE = ENVIRONMENT }| ).
+
+  ENDMETHOD.
 ENDCLASS.
 
 
