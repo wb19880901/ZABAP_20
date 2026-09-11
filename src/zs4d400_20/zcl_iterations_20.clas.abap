@@ -52,19 +52,65 @@ CLASS zcl_iterations_20 IMPLEMENTATION.
     " Contador/índice implícito: sy-tabix
     "=======================================================================
 
-    DATA numbers TYPE TABLE OF i.
+*    DATA numbers TYPE TABLE OF i.
+*
+*    APPEND 10 TO numbers.
+*    APPEND 20 TO numbers.
+*    APPEND 30 TO numbers.
+*
+*    DATA number TYPE i.
+*
+*    LOOP AT numbers INTO number.
+*
+*      out->write( |Fila: { sy-tabix } - Valor: { number }| ).
+*
+*    ENDLOOP.
 
-    APPEND 10 TO numbers.
-    APPEND 20 TO numbers.
-    APPEND 30 TO numbers.
+
+* Declarations
+**********************************************************************
+
+*    CONSTANTS c_number TYPE i VALUE 3.
+     CONSTANTS c_number TYPE i VALUE 5.
+*    CONSTANTS c_number TYPE i VALUE 10.
 
     DATA number TYPE i.
 
-    LOOP AT numbers INTO number.
+* Example 1: DO ... ENDDO with TIMES
+**********************************************************************
 
-      out->write( |Fila: { sy-tabix } - Valor: { number }| ).
+    out->write(  `----------------------------------` ).
+    out->write(  `Example 1: DO ... ENDDO with TIMES` ).
+    out->write(  `----------------------------------` ).
 
-    ENDLOOP.
+    DO c_number TIMES.
+      out->write(  `Hello World` ).
+    ENDDO.
+
+* Example 2: DO ... ENDDO with Abort Condition
+**********************************************************************
+
+    out->write(  `-------------------------------` ).
+    out->write(  `Example 2: With Abort Condition` ).
+    out->write(  `-------------------------------` ).
+
+    number = c_number * c_number.
+
+    " count backwards from number to c_number.
+    DO.
+
+      out->write( |{ sy-index }: Value of number: {  number }| ).
+      number = number - 1.
+
+      "abort condition
+      IF number <= c_number.
+        EXIT.
+      ENDIF.
+
+    ENDDO.
+
+
+
 
   ENDMETHOD.
 ENDCLASS.
