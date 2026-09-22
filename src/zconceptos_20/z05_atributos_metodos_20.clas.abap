@@ -1,14 +1,20 @@
-class Z05_ATRIBUTOS_METODOS_20 definition
-  public
-  final
-  create public .
+CLASS z05_atributos_metodos_20 DEFINITION
+  PUBLIC
+  FINAL
+  CREATE PUBLIC .
 
-public section.
-protected section.
-private section.
+  PUBLIC SECTION.
+
+    INTERFACES if_oo_adt_classrun .
+  PROTECTED SECTION.
+  PRIVATE SECTION.
 ENDCLASS.
 
 
 
-CLASS Z05_ATRIBUTOS_METODOS_20 IMPLEMENTATION.
+CLASS z05_atributos_metodos_20 IMPLEMENTATION.
+
+
+  METHOD if_oo_adt_classrun~main.
+  ENDMETHOD.
 ENDCLASS.
