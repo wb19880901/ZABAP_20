@@ -3,37 +3,36 @@
 *"* declarations
 
 " ======================================================================
-" CLASE LOCAL: DEFINICIÓN CON CONSTRUCTORES
+" ENUNCIADO 1 — Atributos y métodos de instancia y estáticos
+" CLASE LOCAL: DEFINICIÓN
 " ======================================================================
-
 CLASS lcl_connection DEFINITION.
   PUBLIC SECTION.
+    " Atributo de instancia: cada objeto guarda su propio código de aerolínea
     DATA carrier_id TYPE /dmo/carrier_id.
+
+    " Atributo estático: variable global compartida por todos los objetos
     CLASS-DATA conn_counter TYPE i.
 
-    " Constructor de instancia: reemplaza a set_carrier_id
-    METHODS constructor
-      IMPORTING
-        i_carrier_id TYPE /dmo/carrier_id.
+    " Método de instancia: modifica el carrier_id del objeto actual
+    METHODS set_carrier_id
+      IMPORTING i_carrier_id TYPE /dmo/carrier_id.
 
-    " Constructor estático: reemplaza la llamada explícita de inicialización
-    CLASS-METHODS class_constructor.
+    " Método estático: suma 1 al contador global de la clase
+    CLASS-METHODS increase_counter.
 ENDCLASS.
 
 " ======================================================================
-" CLASE LOCAL: IMPLEMENTACIÓN CON CONSTRUCTORES
+" CLASE LOCAL: IMPLEMENTACIÓN
 " ======================================================================
 CLASS lcl_connection IMPLEMENTATION.
-  METHOD constructor.
-    " 1. Asignación del atributo de instancia
+  METHOD set_carrier_id.
+    " Asignamos el parámetro recibido al atributo de la instancia
     carrier_id = i_carrier_id.
-
-    " 2. Incremento automático por cada objeto creado
-    conn_counter = conn_counter + 1.
   ENDMETHOD.
 
-  METHOD class_constructor.
-    " Opcional: Inicialización única de la clase al cargarse en memoria
-    conn_counter = 0.
+  METHOD increase_counter.
+    " Incrementamos la variable estática compartida
+    conn_counter = conn_counter + 1.
   ENDMETHOD.
 ENDCLASS.
