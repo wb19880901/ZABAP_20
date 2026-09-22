@@ -92,13 +92,14 @@ CLASS zcl_internal_table_abap_sql_20 IMPLEMENTATION.
 ** Example 4: ORDER BY and DISTINCT
 ***********************************************************************
 *
-*    SELECT
-*      FROM /DMO/I_Airport
-*    FIELDS DISTINCT CountryCode
-*     ORDER BY CountryCode
-*     INTO TABLE @DATA(countryCodes).
-*
-*    out->write(  countryCodes ).
+    SELECT
+      FROM /DMO/I_Airport
+    FIELDS DISTINCT CountryCode "DISTINCT = filas no duplicadas
+     WHERE City = 'London'
+     ORDER BY CountryCode DESCENDING "DESCENDING = ORDEN DESCENDENTE, si no incluye el orden será ascendente.
+     INTO TABLE @DATA(countryCodes).
+
+    out->write(  countryCodes ).
 
 * Example 5: UNION (ALL)
 **********************************************************************
