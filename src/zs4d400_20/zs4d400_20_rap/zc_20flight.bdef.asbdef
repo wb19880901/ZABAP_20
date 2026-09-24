@@ -7,9 +7,9 @@ define behavior for ZC_20Flight alias Flight
 extensible
 use etag
 {
-  use create;
+  //  use create;
   use update;
-  use delete;
+  //  use delete;
 
   use action Edit;
   use action Activate;
@@ -17,4 +17,5 @@ use etag
   use action Resume;
   use action Prepare;
 
+  field ( readonly ) PlaneTypeID;
 }
