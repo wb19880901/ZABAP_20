@@ -81,5 +81,6 @@ CLASS zcl_structured_data_types_20 IMPLEMENTATION.
     out->write(  `Example 4: Nested Structured Type` ).
     out->write( connection_nested ).
 
+
   ENDMETHOD.
 ENDCLASS.
