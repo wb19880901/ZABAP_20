@@ -19,6 +19,7 @@ CLASS zcl_20_iterate_duplicate IMPLEMENTATION.
 
     CONSTANTS max_count TYPE i VALUE 20.
 
+
     DATA numbers TYPE TABLE OF i.
     DATA output TYPE TABLE OF string.
 
