@@ -2,7 +2,9 @@
 //@AbapCatalog.viewEnhancementCategory: [#NONE]
 @AbapCatalog: {
     dataMaintenance: #RESTRICTED,
-    viewEnhancementCategory: [#NONE]
+    viewEnhancementCategory: [#PROJECTION_LIST],
+    extensibility.dataSources: [ 'Employee' ],
+    extensibility.elementSuffix: 'ZEM'
   }
 @AccessControl.authorizationCheck: #NOT_REQUIRED
 @EndUserText.label: 'Employee (Entity)'
@@ -13,7 +15,7 @@
     dataClass: #MASTER
 }
 define view entity Z20_R_EMPLOYEE
-  as select from z20_employee
+  as select from z20_employee as Employee
   association[1..1] to Z20_R_Department as _Department
   on $projection.DepartmentId = _Department.Id
 {
