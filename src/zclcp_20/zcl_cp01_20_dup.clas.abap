@@ -126,7 +126,7 @@ CLASS zcl_cp01_20_dup IMPLEMENTATION.
 
     ENDLOOP.
 
- out->write( |\n| ).
+    out->write( |\n| ).
     out->write( '--- 1.3 Transformación de cadenas ---' ).
 
     LOOP AT vuelos_filtrados1 INTO vuelo.
@@ -135,11 +135,11 @@ CLASS zcl_cp01_20_dup IMPLEMENTATION.
 *        AND ( vuelo-origen = 'FRA' OR vuelo-destino = 'FRA' )
 *        AND vuelo-precio <= 1000.
 
-        DATA(codigo) = |{ vuelo-aerolinea }-{ vuelo-n_vuelo }|.
+      DATA(codigo) = |{ vuelo-aerolinea }-{ vuelo-n_vuelo }|.
 
-        out->write(
-          |{ codigo } \| { to_lower( vuelo-destino ) } \| { strlen( codigo ) }|
-        ).
+      out->write(
+        |{ codigo } \| { to_lower( vuelo-destino ) } \| { strlen( codigo ) }|
+      ).
 *      ENDIF.
 
     ENDLOOP.
