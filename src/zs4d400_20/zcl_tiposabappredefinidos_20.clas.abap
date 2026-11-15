@@ -12,7 +12,8 @@ ENDCLASS.
 
 
 
-CLASS zcl_tiposabappredefinidos_20 IMPLEMENTATION.
+CLASS ZCL_TIPOSABAPPREDEFINIDOS_20 IMPLEMENTATION.
+
 
 METHOD if_oo_adt_classrun~main.
 

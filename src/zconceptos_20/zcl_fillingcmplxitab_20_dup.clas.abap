@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_fillingcmplxitab_20_dup IMPLEMENTATION.
+CLASS ZCL_FILLINGCMPLXITAB_20_DUP IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

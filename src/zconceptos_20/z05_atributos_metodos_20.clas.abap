@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS z05_atributos_metodos_20 IMPLEMENTATION.
+CLASS Z05_ATRIBUTOS_METODOS_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_sort_statement_20 IMPLEMENTATION.
+CLASS ZCL_SORT_STATEMENT_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

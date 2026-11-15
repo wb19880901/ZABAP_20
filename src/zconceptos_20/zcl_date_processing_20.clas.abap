@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_date_processing_20 IMPLEMENTATION.
+CLASS ZCL_DATE_PROCESSING_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

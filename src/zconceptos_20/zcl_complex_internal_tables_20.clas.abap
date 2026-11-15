@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_complex_internal_tables_20 IMPLEMENTATION.
+CLASS ZCL_COMPLEX_INTERNAL_TABLES_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_plantilla_cadenas_20 IMPLEMENTATION.
+CLASS ZCL_PLANTILLA_CADENAS_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

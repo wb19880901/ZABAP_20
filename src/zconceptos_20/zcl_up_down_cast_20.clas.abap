@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_up_down_cast_20 IMPLEMENTATION.
+CLASS ZCL_UP_DOWN_CAST_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_20_local_class_duplicate IMPLEMENTATION.
+CLASS ZCL_20_LOCAL_CLASS_DUPLICATE IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

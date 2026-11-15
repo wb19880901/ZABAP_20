@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_join_syntax_20 IMPLEMENTATION.
+CLASS ZCL_JOIN_SYNTAX_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

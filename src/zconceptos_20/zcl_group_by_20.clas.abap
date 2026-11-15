@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_group_by_20 IMPLEMENTATION.
+CLASS ZCL_GROUP_BY_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

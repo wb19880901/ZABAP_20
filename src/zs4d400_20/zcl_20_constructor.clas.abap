@@ -12,8 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_20_constructor IMPLEMENTATION.
-
+CLASS ZCL_20_CONSTRUCTOR IMPLEMENTATION.
 
 
 METHOD if_oo_adt_classrun~main.
@@ -73,5 +72,4 @@ METHOD if_oo_adt_classrun~main.
       out->write( connection->get_output( ) ).
     ENDLOOP.
   ENDMETHOD.
-
 ENDCLASS.

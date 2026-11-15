@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_order_by_20 IMPLEMENTATION.
+CLASS ZCL_ORDER_BY_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

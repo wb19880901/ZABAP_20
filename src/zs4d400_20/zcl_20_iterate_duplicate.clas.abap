@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_20_iterate_duplicate IMPLEMENTATION.
+CLASS ZCL_20_ITERATE_DUPLICATE IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

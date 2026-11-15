@@ -12,7 +12,8 @@ ENDCLASS.
 
 
 
-CLASS zcl_field_symbols_20 IMPLEMENTATION.
+CLASS ZCL_FIELD_SYMBOLS_20 IMPLEMENTATION.
+
 
 METHOD if_oo_adt_classrun~main.
 * Execute this class using Profile As->ABAP Application

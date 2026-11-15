@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_typeconversiones_20 IMPLEMENTATION.
+CLASS ZCL_TYPECONVERSIONES_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

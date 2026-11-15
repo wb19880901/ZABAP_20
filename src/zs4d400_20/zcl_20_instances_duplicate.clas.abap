@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_20_instances_duplicate IMPLEMENTATION.
+CLASS ZCL_20_INSTANCES_DUPLICATE IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.
@@ -43,5 +43,4 @@ CLASS zcl_20_instances_duplicate IMPLEMENTATION.
 
 
   ENDMETHOD.
-
 ENDCLASS.

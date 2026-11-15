@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_secondary_key_20 IMPLEMENTATION.
+CLASS ZCL_SECONDARY_KEY_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

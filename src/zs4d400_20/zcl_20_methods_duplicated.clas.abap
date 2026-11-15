@@ -12,8 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_20_methods_duplicated IMPLEMENTATION.
-
+CLASS ZCL_20_METHODS_DUPLICATED IMPLEMENTATION.
 
 
 METHOD if_oo_adt_classrun~main.
@@ -93,5 +92,4 @@ METHOD if_oo_adt_classrun~main.
     ENDLOOP.
 
   ENDMETHOD.
-
 ENDCLASS.

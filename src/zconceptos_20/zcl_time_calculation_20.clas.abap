@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_time_calculation_20 IMPLEMENTATION.
+CLASS ZCL_TIME_CALCULATION_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

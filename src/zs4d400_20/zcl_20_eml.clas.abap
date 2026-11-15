@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_20_eml IMPLEMENTATION.
+CLASS ZCL_20_EML IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_structure_20 IMPLEMENTATION.
+CLASS ZCL_STRUCTURE_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

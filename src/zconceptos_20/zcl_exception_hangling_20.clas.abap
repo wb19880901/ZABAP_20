@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_exception_hangling_20 IMPLEMENTATION.
+CLASS ZCL_EXCEPTION_HANGLING_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

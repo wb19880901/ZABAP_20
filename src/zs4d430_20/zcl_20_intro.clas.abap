@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_20_intro IMPLEMENTATION.
+CLASS ZCL_20_INTRO IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

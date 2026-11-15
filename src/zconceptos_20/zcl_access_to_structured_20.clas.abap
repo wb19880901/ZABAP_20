@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_access_to_structured_20 IMPLEMENTATION.
+CLASS ZCL_ACCESS_TO_STRUCTURED_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

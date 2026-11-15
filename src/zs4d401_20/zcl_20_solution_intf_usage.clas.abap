@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_20_solution_intf_usage IMPLEMENTATION.
+CLASS ZCL_20_SOLUTION_INTF_USAGE IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

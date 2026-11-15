@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_calculoaritmetico_20 IMPLEMENTATION.
+CLASS ZCL_CALCULOARITMETICO_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

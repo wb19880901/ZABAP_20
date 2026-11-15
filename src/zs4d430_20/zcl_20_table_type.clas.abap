@@ -33,7 +33,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_20_table_type IMPLEMENTATION.
+CLASS ZCL_20_TABLE_TYPE IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

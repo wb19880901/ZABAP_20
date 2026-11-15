@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_table_reductions_20 IMPLEMENTATION.
+CLASS ZCL_TABLE_REDUCTIONS_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

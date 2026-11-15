@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_tareas_exitosas_20 IMPLEMENTATION.
+CLASS ZCL_TAREAS_EXITOSAS_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

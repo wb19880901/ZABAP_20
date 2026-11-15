@@ -23,7 +23,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_cp01_20 IMPLEMENTATION.
+CLASS ZCL_CP01_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

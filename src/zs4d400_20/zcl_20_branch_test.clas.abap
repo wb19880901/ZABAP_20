@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_20_branch_test IMPLEMENTATION.
+CLASS ZCL_20_BRANCH_TEST IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

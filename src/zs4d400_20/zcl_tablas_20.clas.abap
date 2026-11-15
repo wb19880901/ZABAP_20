@@ -10,7 +10,9 @@ CLASS zcl_tablas_20 DEFINITION
 ENDCLASS.
 
 
-CLASS zcl_tablas_20 IMPLEMENTATION.
+
+CLASS ZCL_TABLAS_20 IMPLEMENTATION.
+
 
   METHOD if_oo_adt_classrun~main.
 

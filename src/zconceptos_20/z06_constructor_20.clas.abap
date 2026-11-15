@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS z06_constructor_20 IMPLEMENTATION.
+CLASS Z06_CONSTRUCTOR_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

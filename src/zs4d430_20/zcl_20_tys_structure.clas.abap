@@ -43,7 +43,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_20_tys_structure IMPLEMENTATION.
+CLASS ZCL_20_TYS_STRUCTURE IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

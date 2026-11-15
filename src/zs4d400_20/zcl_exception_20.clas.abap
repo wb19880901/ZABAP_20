@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_exception_20 IMPLEMENTATION.
+CLASS ZCL_EXCEPTION_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.
@@ -106,7 +106,4 @@ CLASS zcl_exception_20 IMPLEMENTATION.
 
 
   ENDMETHOD.
-
-
-
 ENDCLASS.

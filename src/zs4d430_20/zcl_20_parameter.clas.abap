@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_20_parameter IMPLEMENTATION.
+CLASS ZCL_20_PARAMETER IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

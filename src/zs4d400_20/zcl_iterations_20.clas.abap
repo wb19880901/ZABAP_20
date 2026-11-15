@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_iterations_20 IMPLEMENTATION.
+CLASS ZCL_ITERATIONS_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

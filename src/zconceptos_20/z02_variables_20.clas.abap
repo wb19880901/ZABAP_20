@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS z02_variables_20 IMPLEMENTATION.
+CLASS Z02_VARIABLES_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.
@@ -91,11 +91,3 @@ CLASS z02_variables_20 IMPLEMENTATION.
 
   ENDMETHOD.
 ENDCLASS.
-
-
-
-
-
-
-
-

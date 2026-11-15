@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_condicional_20 IMPLEMENTATION.
+CLASS ZCL_CONDICIONAL_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

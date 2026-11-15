@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_aggregate_functions_20 IMPLEMENTATION.
+CLASS ZCL_AGGREGATE_FUNCTIONS_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

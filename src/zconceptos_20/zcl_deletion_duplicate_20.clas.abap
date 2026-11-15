@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_deletion_duplicate_20 IMPLEMENTATION.
+CLASS ZCL_DELETION_DUPLICATE_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

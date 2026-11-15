@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_20_solution_auth_check IMPLEMENTATION.
+CLASS ZCL_20_SOLUTION_AUTH_CHECK IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

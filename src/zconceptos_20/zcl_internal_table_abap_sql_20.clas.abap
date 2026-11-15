@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_internal_table_abap_sql_20 IMPLEMENTATION.
+CLASS ZCL_INTERNAL_TABLE_ABAP_SQL_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

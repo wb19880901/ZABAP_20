@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_dataobjects_20 IMPLEMENTATION.
+CLASS ZCL_DATAOBJECTS_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

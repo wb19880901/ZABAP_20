@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_resultados_inesperados_20 IMPLEMENTATION.
+CLASS ZCL_RESULTADOS_INESPERADOS_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

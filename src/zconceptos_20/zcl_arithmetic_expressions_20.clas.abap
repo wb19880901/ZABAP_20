@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_arithmetic_expressions_20 IMPLEMENTATION.
+CLASS ZCL_ARITHMETIC_EXPRESSIONS_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

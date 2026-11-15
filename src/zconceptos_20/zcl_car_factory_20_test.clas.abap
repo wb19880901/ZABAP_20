@@ -31,24 +31,31 @@ CLASS zcl_car_factory_20_test DEFINITION
   PRIVATE SECTION.
 ENDCLASS.
 
-CLASS zcl_car_factory_20_test IMPLEMENTATION.
+
+
+CLASS ZCL_CAR_FACTORY_20_TEST IMPLEMENTATION.
+
 
   METHOD constructor.
     gv_car_name = iv_name.
     gv_total_cars = gv_total_cars + 1. " Se incrementa secuencialmente al crear cada objeto
   ENDMETHOD.
 
+
   METHOD get_factory_report.
     rv_report = |--- [Informe global de la fábrica] --- Producción total: { gv_total_cars } vehículos|.
   ENDMETHOD.
+
 
   METHOD accelerate.
     gv_current_speed = gv_current_speed + iv_speed_up.
   ENDMETHOD.
 
+
   METHOD display_car_info.
     rv_info = |Vehículo: { gv_car_name } - Velocidad actual: { gv_current_speed } km/h|.
   ENDMETHOD.
+
 
   METHOD if_oo_adt_classrun~main.
 

@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_20_solution_factory IMPLEMENTATION.
+CLASS ZCL_20_SOLUTION_FACTORY IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

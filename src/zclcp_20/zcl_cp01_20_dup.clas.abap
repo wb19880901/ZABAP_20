@@ -23,7 +23,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_cp01_20_dup IMPLEMENTATION.
+CLASS ZCL_CP01_20_DUP IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

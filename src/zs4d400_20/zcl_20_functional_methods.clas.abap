@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_20_functional_methods IMPLEMENTATION.
+CLASS ZCL_20_FUNCTIONAL_METHODS IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

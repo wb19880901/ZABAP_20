@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_structured_data_types_20 IMPLEMENTATION.
+CLASS ZCL_STRUCTURED_DATA_TYPES_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

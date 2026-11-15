@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_conversions_forzadas_20 IMPLEMENTATION.
+CLASS ZCL_CONVERSIONS_FORZADAS_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

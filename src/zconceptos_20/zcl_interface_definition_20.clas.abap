@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_interface_definition_20 IMPLEMENTATION.
+CLASS ZCL_INTERFACE_DEFINITION_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

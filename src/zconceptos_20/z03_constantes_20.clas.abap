@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS z03_constantes_20 IMPLEMENTATION.
+CLASS Z03_CONSTANTES_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

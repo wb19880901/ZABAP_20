@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_singleton_pattern_20 IMPLEMENTATION.
+CLASS ZCL_SINGLETON_PATTERN_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

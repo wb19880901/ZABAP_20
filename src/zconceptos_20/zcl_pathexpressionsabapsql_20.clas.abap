@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_pathexpressionsabapsql_20 IMPLEMENTATION.
+CLASS ZCL_PATHEXPRESSIONSABAPSQL_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

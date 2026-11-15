@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_inheritance_implet_20 IMPLEMENTATION.
+CLASS ZCL_INHERITANCE_IMPLET_20 IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.
