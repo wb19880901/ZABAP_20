@@ -1,14 +1,20 @@
-class Z04_STRING_LITERALS_20 definition
-  public
-  final
-  create public .
+CLASS z04_string_literals_20 DEFINITION
+  PUBLIC
+  FINAL
+  CREATE PUBLIC .
 
-public section.
-protected section.
-private section.
+  PUBLIC SECTION.
+
+    INTERFACES if_oo_adt_classrun .
+  PROTECTED SECTION.
+  PRIVATE SECTION.
 ENDCLASS.
 
 
 
 CLASS Z04_STRING_LITERALS_20 IMPLEMENTATION.
+
+
+  METHOD if_oo_adt_classrun~main.
+  ENDMETHOD.
 ENDCLASS.

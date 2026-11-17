@@ -1,13 +1,22 @@
-class Z01_CLASE01_20 definition
-  public
-  create private .
+CLASS z01_clase01_20 DEFINITION
+  PUBLIC
+  FINAL
+  CREATE PUBLIC .
 
-public section.
-protected section.
-private section.
+  PUBLIC SECTION.
+
+    INTERFACES if_oo_adt_classrun .
+  PROTECTED SECTION.
+  PRIVATE SECTION.
 ENDCLASS.
 
 
 
 CLASS Z01_CLASE01_20 IMPLEMENTATION.
+
+
+  METHOD if_oo_adt_classrun~main.
+    out->write( 'HOLA MUNDO' ).
+    out->write( |HOLA MUNDO| ).
+  ENDMETHOD.
 ENDCLASS.

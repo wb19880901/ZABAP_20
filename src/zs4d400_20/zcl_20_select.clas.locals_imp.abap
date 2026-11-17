@@ -72,14 +72,4 @@ CLASS lcl_connection IMPLEMENTATION.
 
   ENDMETHOD.
 
-*  METHOD set_attributes.
-*    IF i_carrier_id IS INITIAL OR i_connection_id IS INITIAL.
-*      RAISE EXCEPTION TYPE cx_abap_invalid_value.
-*    ENDIF.
-*
-*    carrier_id    = i_carrier_id.
-*    connection_id = i_connection_id.
-*
-*  ENDMETHOD.
-
 ENDCLASS.

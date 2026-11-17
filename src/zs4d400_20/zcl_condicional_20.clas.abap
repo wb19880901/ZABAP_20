@@ -21,10 +21,10 @@ CLASS ZCL_CONDICIONAL_20 IMPLEMENTATION.
 * Declarations
 **********************************************************************
 
-*    CONSTANTS c_number TYPE i VALUE 0.
+     CONSTANTS c_number TYPE i VALUE 0.
 *    CONSTANTS c_number TYPE i VALUE 1.
 *    CONSTANTS c_number TYPE i VALUE 2.
-     CONSTANTS c_number TYPE i VALUE -1.
+*    CONSTANTS c_number TYPE i VALUE -1.
 *    CONSTANTS c_number TYPE i VALUE -2.
 
 * Example 1: Simple IF ... ENDIF.

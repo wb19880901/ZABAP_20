@@ -2,7 +2,7 @@ class ZBP_C_00FLIGHT000 definition
   public
   abstract
   final
-  create public .
+  for behavior of ZC_00FLIGHT000 .
 
 public section.
 protected section.

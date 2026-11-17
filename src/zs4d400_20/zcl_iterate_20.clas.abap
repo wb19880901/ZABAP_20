@@ -58,7 +58,7 @@ CLASS ZCL_ITERATE_20 IMPLEMENTATION.
     DATA(counter) = 0.
     LOOP AT numbers INTO DATA(number).
 
-*      counter = counter + 1.
+*     counter = counter + 1.
       counter += 1.
 
       APPEND |{ counter WIDTH = 4 ALIGN = LEFT }: { number WIDTH = 10 ALIGN = RIGHT }|

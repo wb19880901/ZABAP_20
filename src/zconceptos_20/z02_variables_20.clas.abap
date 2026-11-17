@@ -82,12 +82,14 @@ CLASS Z02_VARIABLES_20 IMPLEMENTATION.
 *    DATE = USER          → formato del usuario
 *    DATE = ISO           → 2025-03-15
 *    DATE = RAW           → 20250315
-*    DATE = ENVIRONMENT   → formato determinado por el entorno
+*    DATE = ENVIRONMENT   → formato determinado por el entorno>
 
     out->write( |USER        -> { lv_fechaalta DATE = USER }| ).
     out->write( |ISO         -> { lv_fechaalta DATE = ISO }| ).
     out->write( |RAW         -> { lv_fechaalta DATE = RAW }| ).
     out->write( |ENVIRONMENT -> { lv_fechaalta DATE = ENVIRONMENT }| ).
+
+
 
   ENDMETHOD.
 ENDCLASS.

@@ -21,8 +21,8 @@ METHOD if_oo_adt_classrun~main.
 **********************************************************************
 
   " comment/uncomment the following declarations and check the output
-*    DATA variable TYPE string.
-     DATA variable TYPE i.
+     DATA variable TYPE string.
+*    DATA variable TYPE i.
 *    DATA variable TYPE d.
 *    DATA variable TYPE c LENGTH 10.
 *    DATA variable TYPE n LENGTH 10.
