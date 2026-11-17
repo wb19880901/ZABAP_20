@@ -9,13 +9,39 @@ CLASS zcl_cp02_20 DEFINITION
   PROTECTED SECTION.
   PRIVATE SECTION.
 
+*----------------------------------------------------------------------*
+* TAREA 4.1 - ANÁLISIS DEL MODELO DE DATOS LOCAL (ty_reserva)
+*----------------------------------------------------------------------*
+* 1. IDENTIFICACIÓN DE TIPOS GENÉRICOS (Built-in Types):
+*    Actualmente, el 100% de los campos de la estructura local ty_reserva
+*    utilizan tipos técnicos genéricos sin semántica de negocio:
+*    - id_reserva (i)               : Entero genérico.
+*    - aerolinea  (c LENGTH 2)      : Texto genérico de 2 caracteres.
+*    - n_vuelo    (n LENGTH 4)      : Texto numérico genérico de 4 dígitos.
+*    - pasajero   (string)          : Cadena dinámica sin longitud máxima.
+*    - fecha      (d)               : Fecha técnica genérica (AAAAMMDD).
+*    - precio     (p LENGTH 11 DEC 2): Decimal empaquetado genérico.
+*    - estado     (c LENGTH 1)      : Carácter genérico de 1 posición.
+*
+* 2. NECESIDADES SEMÁNTICAS (Beneficios de usar Elementos de Datos DDIC):
+*    - Etiquetas de campo (Field Labels): Todos los campos necesitan textos
+*      cortos, medios y largos para cabeceras de informes y UI (Fiori).
+*    - Ayudas de búsqueda (F4) y validación de valores:
+*      * aerolinea: Requiere ayuda de búsqueda (F4) con códigos IATA válidos.
+*      * estado   : Requiere restringir/documentar valores ('A'=Activa, 'C'=Cancelada).
+*      * fecha    : Con tipo global DATS habilita selector de calendario en UI.
+*    - Documentación (F1) y estandarización:
+*      * id_reserva, n_vuelo, pasajero (acotado a CHAR 40) y precio (DEC 11,2)
+*        ganan reutilización centralizada en clases, CDS Views y APIs.
+*----------------------------------------------------------------------*
+
     TYPES: BEGIN OF ty_reserva,
              id_reserva TYPE i,
              aerolinea  TYPE c LENGTH 2,
              n_vuelo    TYPE n LENGTH 4,
              pasajero   TYPE string,
              fecha      TYPE d,
-             precio     TYPE p LENGTH 8 DECIMALS 2,
+             precio     TYPE p LENGTH 11 DECIMALS 2,
              estado     TYPE c LENGTH 1,
            END OF ty_reserva,
            tt_reservas_tab TYPE SORTED TABLE OF ty_reserva WITH UNIQUE KEY id_reserva,
