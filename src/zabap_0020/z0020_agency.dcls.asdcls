@@ -1,0 +1,11 @@
+@EndUserText.label: 'ACCESS CONTROL AGENCY'
+@MappingRole: true
+define role Z0020_AGENCY {
+    grant 
+        select
+            on
+                Z0020_AGENCY
+                    where
+                        (agency_id) = aspect pfcg_auth(/LRN/AGCY, /LRN/AGCY, ACTVT = '03');
+                        
+}
