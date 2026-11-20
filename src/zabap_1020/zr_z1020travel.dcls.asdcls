@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_Z1020TRAVEL'
+@MappingRole: true
+define role ZR_Z1020TRAVEL {
+  grant select on ZR_Z1020TRAVEL
+  where TRUE;
+}
